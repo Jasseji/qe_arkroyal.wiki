@@ -5,4 +5,4 @@ Current and Planned Locations:
 * R104 Cayman Islands
 * R105 Santa Barbara
 
-<iframe src="https://www.google.com/maps/d/embed?mid=10EqnmKNm-zRUAilCrmBOxUJTwic9Slk&ehbc=2E312F" width="640" height="480"></iframe>
+https://www.google.com/maps/d/embed?mid=10EqnmKNm-zRUAilCrmBOxUJTwic9Slk&ehbc=2E312F
