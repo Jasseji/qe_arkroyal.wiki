@@ -1,6 +1,6 @@
 Current and Planned Locations:
-R101 English Channel
-R102 Persian Gulf
-R103 RAF Valley AB
-R104 Cayman Islands
-R105 Santa Barbara
+* R101 English Channel
+* R102 Persian Gulf
+* R103 RAF Valley AB
+* R104 Cayman Islands
+* R105 Santa Barbara
