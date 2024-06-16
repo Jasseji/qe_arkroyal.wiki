@@ -1,4 +1,4 @@
-Here are some of the main features we are planning
+Here are some of the main features we are planning.
 
 
 New features Planned:
@@ -10,7 +10,7 @@ New features Planned:
 
 
 Updates for current features:
-* Updating colliders for hanger to enable lifts to rise when in hanger without aircraft rising to runway.
+* Updating colliders for the hanger and ship to enable lifts to rise when in hanger without aircraft rising to runway.
 * Updated Merlin model with AEW pod.
 * Updated flying Merlin paths.
 
