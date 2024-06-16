@@ -8,6 +8,7 @@ Current and Planned Locations:
 * R107 Falklands
 * R108 New Zealand
 * QE09 Tokyo
+* QE10 RNAD Coulport (docked)
 * HMS QE Moving English Channel
 
 All Locations above and all planned locations can be found in the following link:
