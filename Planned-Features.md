@@ -2,7 +2,7 @@ Here are some of the main features we are planning.
 
 
 New features Planned:
-* More Locations
+* More Locations - Moving and Static
 * Hanger interior objects and re-texturing
 * Replacement of All escort ships with own model to remove dependency and enable adding features like moveable hanger doors.
 * Creation of own toolbar. 
