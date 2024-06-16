@@ -2,7 +2,7 @@ Guide on how to use, Planes which work with and without fake tailhook
 
 Some aircraft will work without enabling FAKE TAIL HOOK and  Launchbar enabled in Touching cloud Panel. These settings are Under Aircraft in the touching cloud panel. Below is a list of aircraft we have tested. This functionality may change in future updates to the carrier and to individual aircraft. 
 
-NEEDS FAKE TAIL HOOK and Launchbar enabled:
+Needs Fake Tailhook and Launchbar enabled:
 * F-18 F AND G FS.to mod
 * CJ sim Rafale
 * F-18 asobo 
