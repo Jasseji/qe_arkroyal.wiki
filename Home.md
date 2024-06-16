@@ -33,6 +33,8 @@ Static Locations:
 
 R101 English Channel
 R102 Persian Gulf
+R103 RAF Valley
+R104 Cayman Islands
  
 All Locations ILS: 109.950Mhz, UNICOM 122.800Mhz
 
