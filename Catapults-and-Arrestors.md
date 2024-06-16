@@ -1,3 +1,6 @@
+* Catapult and Arrestor Wires require TouchinCloud's Kuznetsov Aircraft Carrier Package DEMO: https://msfs.touching.cloud/mods/kuznetsov-carrier-group/
+* Rear Catapult Requires TouchingCloud's Kinetic Assistant https://msfs.touching.cloud/mods/kinetic-assistant/
+
 Guide on how to use, Planes which work with and without fake tailhook
 
 Some aircraft will work without enabling Fake Tailhook and Launchbar enabled in Touching Cloud Panel. These settings are Under Aircraft in the touching cloud panel. Below is a list of aircraft we have tested. This functionality may change in future updates to the carrier and to individual aircraft. 
