@@ -8,3 +8,4 @@
 - Catapult Requires Crashes Turned Off
 - Only SuperWarrior F18 works reliably with Cats and Arrestors out of the Box, other planes might require the Tailhook and Launchbar Option from TC's Carrier Panel
 - After Restart the Escort Ships float in the air sometimes (Known with other Mods as well)
+- Planes on Elevators still a bit Bumpy - Known issue due to MSFS Updating Height
