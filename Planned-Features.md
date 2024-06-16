@@ -11,6 +11,6 @@ New features Planned:
 
 Updates for current features:
 * Updating colliders for the hanger and ship to enable lifts to rise when in hanger without aircraft rising to runway.
-* Updated Merlin model with AEW pod.
+* Updated Flying Merlin model with AEW pod.
 * Updated flying Merlin paths.
 
