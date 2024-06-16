@@ -31,10 +31,10 @@ Catapult and Arrestor Wires require TouchinCloud's Kuznetsov Aircraft Carrier Pa
 Seafront Vessel Library (Free Download from the In-Game Marketplace)
 Static Locations:
 
-R101 English Channel
-R102 Persian Gulf
-R103 RAF Valley
-R104 Cayman Islands
+* R101 English Channel
+* R102 Persian Gulf
+* R103 RAF Valley
+* R104 Cayman Islands
  
 All Locations ILS: 109.950Mhz, UNICOM 122.800Mhz
 
