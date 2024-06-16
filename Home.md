@@ -30,12 +30,18 @@ Dependencies:
 Catapult and Arrestor Wires require TouchinCloud's Kuznetsov Aircraft Carrier Package: https://msfs.touching.cloud/mods/kuznetsov-carrier-group/
 Seafront Vessel Library (Free Download from the In-Game Marketplace)
 
-Static Locations:
-
+Free Static Locations:
 * R101 English Channel
 * R102 Persian Gulf
 * R103 RAF Valley
 * R104 Cayman Islands
+
+Paid only Locations:
+* R105 Santa Barbara
+* R106 Gdansk Bay
+* R107 Falklands
+* R108 New Zealand
+
  
 All Locations ILS: 109.950Mhz, UNICOM 122.800Mhz
 
