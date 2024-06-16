@@ -1,0 +1,16 @@
+Here are some of the main features we are planning
+
+
+New features Planned:
+* More Locations
+* Hanger interior objects and re-texturing
+* Replacement of All escort ships with own model to remove dependency and enable adding features like moveable hanger doors.
+* Creation of own toolbar. 
+* Arrestor and catapult system integrated into mod to remove touching cloud dependency
+
+
+Updates for current features:
+* Updating colliders for hanger to enable lifts to rise when in hanger without aircraft rising to runway.
+* Updated Merlin model with AEW pod.
+* Updated flying Merlin paths.
+
