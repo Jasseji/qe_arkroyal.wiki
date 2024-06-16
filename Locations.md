@@ -10,5 +10,6 @@ Current and Planned Locations:
 * QE09 Tokyo
 * HMS QE Moving English Channel
 
-All Locations above and all planned locations can be found in the following link.
+All Locations above and all planned locations can be found in the following link:
+
 https://www.google.com/maps/d/embed?mid=10EqnmKNm-zRUAilCrmBOxUJTwic9Slk&ehbc=2E312F
