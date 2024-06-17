@@ -1,12 +1,12 @@
 Current and Planned Locations:
-* R101 English Channel
-* R102 Persian Gulf
-* R103 RAF Valley 
-* R104 Cayman Islands
-* R105 Santa Barbara
-* R106 Gdansk Bay
-* R107 Falklands
-* R108 New Zealand
+* QE01 English Channel
+* QE02 Persian Gulf
+* QE03 RAF Valley 
+* QE04 Cayman Islands
+* QE05 Santa Barbara
+* QE06 Gdansk Bay
+* QE07 Falklands
+* QE08 New Zealand
 * QE09 Tokyo
 * QE10 RNAD Coulport (docked)
 * HMS QE Moving English Channel
