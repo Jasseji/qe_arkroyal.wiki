@@ -6,29 +6,31 @@ https://secure.simmarket.com/ansmedia-hms-queen-elisabeth-carrier-catobar.phtml
 
 Features:
 
-High Quality Carrier Model with Transparent Bridge Windows, assortment of Animations and Static Objects
-Catapults and Arrestor Wires for CATOBAR Operations
-Easy on Performance
-Animated Spinning Radar Dishes
-Working Elevators (Control of the Elevators from TouchingCloud's Carrier Panel)
-Full Night Lighting
-Switchable Runway Lights Angled/Straight, Default Angled (Controls via "HELIPADS" Button in TouchingCloud Carrier Panel)
-Bridges have Interiors and Animated Crew
-Assortment of Landable Escort Ships (Requires Free Seafront Library from Marketplace) 
-Working ILS with Glideslope
-FLOLS Optical Landing System
-Currently only the forward Catapult is Fully Operational with Crew, Rear Catapult Requires TouchingCloud's Kinetic Assistant (Link Below)
-Animated Deck Crew
+* High Quality Carrier Model with Transparent Bridge Windows, assortment of Animations and Static Objects
+* Catapults and Arrestor Wires for CATOBAR Operations
+* Easy on Performance
+* Animated Spinning Radar Dishes
+* Working Elevators (Control of the Elevators from TouchingCloud's Carrier Panel)
+* Full Night Lighting
+* Switchable Runway Lights Angled/Straight, Default Angled (Controls via "HELIPADS" Button in TouchingCloud Carrier Panel)
+* Bridges have Interiors and Animated Crew
+* Assortment of Landable Escort Ships (Requires Free Seafront Library from Marketplace) 
+* Working ILS with Glideslope
+* FLOLS Optical Landing System
+* Currently only the forward Catapult is Fully Operational with Crew, Rear Catapult Requires TouchingCloud's Kinetic Assistant (Link Below)
+* Animated Deck Crew
+
 ILS Features:
 
-Location R102 used as Showcase, featuring 3x ILS Frequencies:
-109.05Mhz Angled Approach (Arresting Wires) - Course 350
-110.95Mhz Straight-In Approach (STOVL Rolling Landing) - Course 360
-111.95Mhz Offset Hover-In Approach - Course 360
+* Location R102 used as Showcase, featuring 3x ILS Frequencies:
+* 109.05Mhz Angled Approach (Arresting Wires) - Course 350
+* 110.95Mhz Straight-In Approach (STOVL Rolling Landing) - Course 360
+* 111.95Mhz Offset Hover-In Approach - Course 360
+
 Dependencies:
 
-Catapult and Arrestor Wires require TouchinCloud's Kuznetsov Aircraft Carrier Package: https://msfs.touching.cloud/mods/kuznetsov-carrier-group/
-Seafront Vessel Library (Free Download from the In-Game Marketplace)
+* Catapult and Arrestor Wires require TouchinCloud's Kuznetsov Aircraft Carrier Package: https://msfs.touching.cloud/mods/kuznetsov-carrier-group/
+* Seafront Vessel Library (Free Download from the In-Game Marketplace)
 
 Free Static Locations:
 * R101 English Channel
