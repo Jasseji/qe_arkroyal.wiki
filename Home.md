@@ -43,7 +43,11 @@ Paid only Locations:
 * R106 Gdansk Bay
 * R107 Falklands
 * R108 New Zealand
-
+* QE09 Tokyo
+* QE10 RNAD Coulport (docked)
+* HMS QE Moving English Channel
+* QE11 Venice
+* QE12 Perth
  
 All Locations ILS: 109.950Mhz, UNICOM 122.800Mhz
 
