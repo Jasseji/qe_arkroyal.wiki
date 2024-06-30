@@ -1,4 +1,4 @@
-Current and Planned Locations:
+Current Locations:
 * QE01 English Channel
 * QE02 Persian Gulf
 * QE03 RAF Valley 
@@ -10,6 +10,8 @@ Current and Planned Locations:
 * QE09 Tokyo
 * QE10 RNAD Coulport (docked)
 * HMS QE Moving English Channel
+* QE11 Venice
+* QE12 Perth
 
 All Locations above and all planned locations can be found in the following link:
 
