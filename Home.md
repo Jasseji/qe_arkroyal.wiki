@@ -19,7 +19,7 @@ Features:
 * FLOLS Optical Landing System
 * Currently only the forward Catapult is Fully Operational with Crew, Rear Catapult Requires TouchingCloud's Kinetic Assistant (Link Below)
 * Animated Deck Crew
-
+* WIP toolbar for carrier controls
 ILS Features:
 
 * Location R102 used as Showcase, featuring 3x ILS Frequencies:
@@ -48,6 +48,7 @@ Paid only Locations:
 * HMS QE Moving English Channel
 * QE11 Venice
 * QE12 Perth
+* QE13 Bodo, Norway
  
 All Locations ILS: 109.950Mhz, UNICOM 122.800Mhz
 
