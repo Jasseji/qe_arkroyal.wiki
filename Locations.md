@@ -1,8 +1,9 @@
-Current Locations:
+## Current Locations Demo:
 * QE01 English Channel
 * QE02 Persian Gulf
 * QE03 RAF Valley 
 * QE04 Cayman Islands
+## Current Locations Paid only:
 * QE05 Santa Barbara
 * QE06 Gdansk Bay
 * QE07 Falklands
@@ -12,6 +13,7 @@ Current Locations:
 * HMS QE Moving English Channel
 * QE11 Venice
 * QE12 Perth
+* QE13 Bodo, Norway
 
 All Locations above and all planned locations can be found in the following link:
 
