@@ -1,4 +1,4 @@
-* - known issues etc.
+# known issues etc.
 
 * cant make elevator go up when in hangar (aircraft gets teleported to runway)
 
