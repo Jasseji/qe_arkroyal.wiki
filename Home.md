@@ -4,7 +4,7 @@ https://news.usni.org/2023/06/08/u-k-considering-adding-catapults-arresting-gear
 NOTE: This is a DEMO Version, please consider purchasing on SIMMARKET:
 https://secure.simmarket.com/ansmedia-hms-queen-elisabeth-carrier-catobar.phtml
 
-Features:
+## Features:
 
 * High Quality Carrier Model with Transparent Bridge Windows, assortment of Animations and Static Objects
 * Catapults and Arrestor Wires for CATOBAR Operations
@@ -20,25 +20,26 @@ Features:
 * Currently only the forward Catapult is Fully Operational with Crew, Rear Catapult Requires TouchingCloud's Kinetic Assistant (Link Below)
 * Animated Deck Crew
 * WIP toolbar for carrier controls
-ILS Features:
+
+## ILS Features:
 
 * Location R102 used as Showcase, featuring 3x ILS Frequencies:
 * 109.05Mhz Angled Approach (Arresting Wires) - Course 350
 * 110.95Mhz Straight-In Approach (STOVL Rolling Landing) - Course 360
 * 111.95Mhz Offset Hover-In Approach - Course 360
 
-Dependencies:
+## Dependencies:
 
-* Catapult and Arrestor Wires require TouchinCloud's Kuznetsov Aircraft Carrier Package: https://msfs.touching.cloud/mods/kuznetsov-carrier-group/
+* Catapult and Arrestor Wires from TouchinCloud's Kuznetsov Aircraft Carrier Package supported but no longer required. (required only for collider change for hanger access): https://msfs.touching.cloud/mods/kuznetsov-carrier-group/
 * Seafront Vessel Library (Free Download from the In-Game Marketplace)
 
-Free Static Locations:
+## Free Static Locations:
 * R101 English Channel
 * R102 Persian Gulf
 * R103 RAF Valley
 * R104 Cayman Islands
 
-Paid only Locations:
+## Paid only Locations:
 * R105 Santa Barbara
 * R106 Gdansk Bay
 * R107 Falklands
@@ -54,7 +55,7 @@ All Locations ILS: 109.950Mhz, UNICOM 122.800Mhz
 
 Additional Locations can be added on request, Animations are a work in Progress.
 
-Installation:
+## Installation:
 Unzip the contents into your Community Folder (when updating, it is best to delete the folder first)
 
 Please consider a small Donation: [DONATE](https://paypal.me/ANSMediaDE?country.x=DE&locale.x=en_US)
