@@ -1,5 +1,5 @@
 ## Current Locations Demo:
-* QE01 English Channel
+* QE01 Marham
 * QE02 Persian Gulf
 * QE03 RAF Valley 
 * QE04 Cayman Islands
