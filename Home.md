@@ -10,28 +10,21 @@ https://secure.simmarket.com/ansmedia-hms-queen-elisabeth-carrier-catobar.phtml
 * Catapults and Arrestor Wires for CATOBAR Operations
 * Easy on Performance
 * Animated Spinning Radar Dishes
-* Working Elevators (Control of the Elevators from TouchingCloud's Carrier Panel)
+* Working Elevators
 * Full Night Lighting
-* Switchable Runway Lights Angled/Straight, Default Angled (Controls via "HELIPADS" Button in TouchingCloud Carrier Panel)
+* Switchable Runway Lights Angled/Straight, Default Straight (Control via ANSMedia Toolbar)
 * Bridges have Interiors and Animated Crew
-* Assortment of Landable Escort Ships (Requires Free Seafront Library from Marketplace) 
+* Assortment of Landable Escort Ships
 * Working ILS with Glideslope
 * FLOLS Optical Landing System
-* Currently only the forward Catapult is Fully Operational with Crew, Rear Catapult Requires TouchingCloud's Kinetic Assistant (Link Below)
 * Animated Deck Crew
 * WIP toolbar for carrier controls
 
 ## ILS Features:
 
-* Location R102 used as Showcase, featuring 3x ILS Frequencies:
-* 109.05Mhz Angled Approach (Arresting Wires) - Course 350
-* 110.95Mhz Straight-In Approach (STOVL Rolling Landing) - Course 360
-* 111.95Mhz Offset Hover-In Approach - Course 360
-
-## Dependencies:
-
-* Catapult and Arrestor Wires from TouchinCloud's Kuznetsov Aircraft Carrier Package supported but no longer required. (required only for collider change for hanger access): https://msfs.touching.cloud/mods/kuznetsov-carrier-group/
-* Seafront Vessel Library (Free Download from the In-Game Marketplace)
+* Location R102 used as Showcase, featuring 2x ILS Frequencies:
+* 109.05Mhz Angled Approach (Arresting Wires)
+* 110.95Mhz Straight-In Approach (STOVL Rolling Landing)
 
 ## Free Static Locations:
 * QE01 of Marham 
