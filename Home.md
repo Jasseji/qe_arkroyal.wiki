@@ -46,7 +46,8 @@ https://secure.simmarket.com/ansmedia-hms-queen-elisabeth-carrier-catobar.phtml
 * QE14 Hawaii
 * QE15 Norfolk
 * QE16 Lossiemouth
- 
+* QE17 Iceland
+
 All Locations ILS: 109.950Mhz, UNICOM 122.800Mhz
 
 Additional Locations can be added on request, Animations are a work in Progress.
