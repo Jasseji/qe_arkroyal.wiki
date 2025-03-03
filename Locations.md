@@ -14,6 +14,10 @@
 * QE11 Venice
 * QE12 Perth
 * QE13 Bodo, Norway
+* QE14 Hawaii
+* QE15 Norfolk
+* QE16 Lossiemouth
+* QE17 Iceland
 
 All Locations above and all planned locations can be found in the following link:
 
