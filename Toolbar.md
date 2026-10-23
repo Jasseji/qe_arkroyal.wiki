@@ -6,14 +6,10 @@
 
 The arrestor slows you down to zero if you are on any runway above 30knots with the tailhook down until you release the tailhook or go more the 1m off runway. Base Arrestors will be removed soon as causing too many issues. Any future ANSMedia projects will. It is recommended you always use our arrestor button anyway as it will always slow you down if you are on the runway and with the tailhook deployed (it will release if you bounce or go off the end). Holds aircraft in position until you retract the tailhook.
 
-It will now detect whether you are needs an ANSMedia Moving Carrier and apply a speed offset to the zero speed.
 
 Animated Arrestorwires are WIP
 
-Future update will automatically detect if you Have caught a wire without pressing this button if you are on a ANSMedia carrier. 
-
-Future Update to Change speedoffset so works with any moving carrier also Planned.
-
+If you have toolbar open it will automatically detect if you Have caught a wire without pressing this button if you are on a ANSMedia carrier. 
 
 
 
