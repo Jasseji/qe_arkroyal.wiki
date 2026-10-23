@@ -18,6 +18,9 @@
 * QE15 Norfolk
 * QE16 Lossiemouth
 * QE17 Iceland
+* QE18 Rosyth (Docked)
+* QE19 Culdrose
+* QE20 Barbados
 
 All Locations above and all planned locations can be found in the following link:
 
