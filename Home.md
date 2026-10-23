@@ -47,6 +47,9 @@ https://secure.simmarket.com/ansmedia-hms-queen-elisabeth-carrier-catobar.phtml
 * QE15 Norfolk
 * QE16 Lossiemouth
 * QE17 Iceland
+* QE18 Rosyth (Docked)
+* QE19 Culdrose
+* QE20 Barbados
 
 All Locations ILS: 109.950Mhz, UNICOM 122.800Mhz
 
